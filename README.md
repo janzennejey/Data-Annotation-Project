@@ -1,4 +1,4 @@
-# [Data-Annotation-Project](https://github.com/janzennejey/Data-Annotation-Project)
+# Data-Annotation-Project
 
 # Object Selection Annotation Project
 This is my first data annotation practice project for object detection.
